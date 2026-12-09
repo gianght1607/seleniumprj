@@ -1,0 +1,13 @@
+# Maven
+target/
+
+# TestNG
+test-output/
+
+# Ảnh chụp khi test fail
+screenshots/
+
+# Eclipse
+.settings/
+.classpath
+.project
